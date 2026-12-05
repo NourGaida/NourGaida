@@ -54,41 +54,14 @@ Python · C/C++ · JavaScript · SQL · Git · Linux · Docker
 - 🤖 Experimenting with pretrained vision models and multimodal learning.
 - 💬 Building LLM-powered applications and intelligent systems.
 
-## 🔬 Featured Projects
-
-### 🩻 Medical Image Classification & Explainable AI
-
-Deep learning approaches for multi-label chest X-ray classification.
-
-**Focus areas:**
-- CNN architectures and transfer learning
-- DenseNet121, ResNet50 and EfficientNet
-- Class imbalance handling
-- Focal Loss and model evaluation
-- Grad-CAM explainability
-
-[Explore the repository](https://github.com/NourGaida/pathologie_classification)
-
-
-### 🔐 LLM-Based Vulnerability Analysis
-
-Exploring local LLMs for Linux kernel CVE applicability assessment using kernel configuration information.
-
-**Focus areas:**
-- Local LLM inference
-- CVE analysis
-- Linux kernel configuration
-- Vulnerability applicability reasoning
-- Structured JSON outputs
-
-
+## 🔬 Featured Projects: check the public repositories 
 
 ## 📫 Let's Connect
 
 <p align="center">
   <a href="https://github.com/NourGaida">GitHub</a> ·
   <a href="https://www.linkedin.com/">LinkedIn</a> ·
-  <a href="https://nourgaida.framer.website/">Portfolio</a>
+  <a href="https://nourgaida.vercel.app/">Portfolio</a>
 </p>
 
 ---
